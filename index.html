@@ -3,217 +3,267 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>11s Space · 软件集合站</title>
-  <meta name="description" content="11s.space 软件集合站 — TomShi11 开发的桌面与移动应用合集，包括极投 (Jitou) 投资追踪、DeskNote 桌面便签等。免费、精致、实用。" />
-  <meta property="og:title" content="11s Space · 软件集合站" />
+  <title>11s.space 软件集合站</title>
+  <meta name="description" content="11s.space 软件集合站：TomShi11 开发的桌面与移动应用合集，包含极投 (Jitou) 投资追踪与 DeskNote 桌面便签。免费、轻量、本地优先。" />
+  <meta property="og:title" content="11s.space 软件集合站" />
   <meta property="og:description" content="TomShi11 开发的桌面与移动应用合集，免费下载。" />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("dl-theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-glow bg-glow-a" aria-hidden="true"></div>
-  <div class="bg-glow bg-glow-b" aria-hidden="true"></div>
+  <div class="optical-ground" aria-hidden="true"></div>
 
-  <header class="nav glass">
-    <a class="brand" href="#top">
-      <img src="assets/brand-logo.png" alt="11s Space" class="brand-logo" />
-      <span class="brand-name">11s<span class="brand-dot">.</span>space</span>
-    </a>
-    <nav class="nav-links">
-      <a href="#apps">应用</a>
-      <a href="#downloads">下载</a>
-      <a href="#about">关于</a>
-      <a class="nav-github" href="https://github.com/TomShi11" target="_blank" rel="noopener">GitHub →</a>
-    </nav>
-  </header>
+  <div class="nav-wrap">
+    <header class="nav lg-surface" data-lg-specular>
+      <a class="brand" href="#top">
+        <img src="assets/brand-logo.png" alt="11s.space" class="brand-logo" />
+        <span class="brand-name">11s.space</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#apps">应用</a>
+        <a href="#downloads">下载</a>
+        <a href="#about">关于</a>
+        <a href="https://github.com/TomShi11" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.39 5.39 0 0 1-4.4 2.26 5.4 5.4 0 0 1-5.4-5.4c0-1.81.89-3.42 2.26-4.4-.44-.06-.9-.1-1.36-.1Z" />
+        </svg>
+      </button>
+    </header>
+  </div>
 
-  <main id="top">
+  <main id="top" class="page">
     <!-- Hero -->
     <section class="hero">
-      <div class="hero-badge">✦ TomShi11 的软件集合站</div>
-      <h1 class="hero-title">我在做的<span class="gradient-text">每一款软件</span></h1>
-      <p class="hero-sub">从投资追踪到桌面效率，收录我开发的桌面与移动应用。全部免费、无广告、持续更新。</p>
-      <div class="hero-actions">
-        <a href="#apps" class="btn btn-primary">
-          <span class="btn-icon">↓</span> 浏览应用
-        </a>
-        <a href="https://github.com/TomShi11" target="_blank" class="btn btn-ghost" rel="noopener">GitHub →</a>
+      <div class="hero-copy">
+        <h1 class="hero-title">独立打磨的每一款工具</h1>
+        <p class="hero-sub">
+          收录 TomShi11 开发的桌面与移动应用，覆盖个人投资追踪与桌面常驻便签。全部免费、无广告，直接提供安装包与 SHA-256 校验值。
+        </p>
+        <div class="hero-actions">
+          <a href="#apps" class="lg-btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M11 4h2v11.17l4.59-4.58L19 12l-7 7-7-7 1.41-1.41L11 15.17V4Z" />
+            </svg>
+            <span>浏览应用</span>
+          </a>
+          <a href="#downloads" class="lg-btn-ghost lg-surface" data-lg-specular>全部安装包</a>
+          <a href="https://github.com/TomShi11" target="_blank" rel="noopener noreferrer" class="lg-btn-ghost lg-surface" data-lg-specular>GitHub 仓库</a>
+        </div>
       </div>
+
+      <aside class="hero-spec" aria-label="站点分发概览">
+        <dl class="spec-list">
+          <div class="spec-row">
+            <dt>在架应用</dt>
+            <dd>2 款独立工具</dd>
+          </div>
+          <div class="spec-row">
+            <dt>支持平台</dt>
+            <dd>Android 7.0+ / Windows 10+</dd>
+          </div>
+          <div class="spec-row">
+            <dt>分发方式</dt>
+            <dd>直链下载，附 SHA-256 校验</dd>
+          </div>
+        </dl>
+      </aside>
     </section>
 
-    <!-- Apps Collection -->
-    <section class="apps-grid" id="apps">
-      <h2 class="section-title">应用合集</h2>
-      <p class="section-sub">每一款都独立打磨，按需取用。</p>
+    <!-- Apps Collection (flattened content plane, crisp rules, glass controls) -->
+    <section class="section" id="apps">
+      <header class="section-head">
+        <h2 class="section-title">应用合集</h2>
+        <p class="section-sub">每款软件独立维护，专注解决一个日常高频场景。</p>
+      </header>
 
-      <div class="app-grid-row">
+      <div class="app-list">
         <!-- 极投 Jitou -->
-        <div class="app-card glass compact">
-          <div class="app-card-left">
-            <img src="assets/jitou-icon-256.png" alt="极投" class="app-icon" />
-          </div>
-          <div class="app-card-body">
-            <div class="app-meta">
-              <h2>极投 <span class="app-en">Jitou</span></h2>
-              <span class="tag tag-blue">Android</span>
-              <span class="tag">v2.0.1</span>
-              <span class="tag tag-free">免费</span>
-            </div>
-            <p class="app-desc">
-              个人投资追踪应用：以 A 股 ETF 与个股为核心，兼顾港股、美股指数与加密资产，
-              提供实时行情、K 线分析、市场温度计、风险体检、收益归因与 AI 深度分析。
-              Material Design 原生体验，手机操作顺手。
-            </p>
-            <div class="app-features">
-              <span>✦ 实时行情</span>
-              <span>✦ K线分析</span>
-              <span>✦ 市场温度计</span>
-              <span>✦ 风险体检</span>
-              <span>✦ 收益归因</span>
-              <span>✦ AI 分析</span>
-            </div>
-            <div class="app-actions">
-              <a href="downloads/Jitou-Android-2.0.apk" class="btn btn-primary btn-sm btn-download" data-app="极投">
-                <span class="btn-icon">↓</span> 下载 APK
-              </a>
-              <a href="https://invest.11s.space" target="_blank" class="btn btn-ghost btn-sm" rel="noopener">Web 版 →</a>
+        <article class="app-row">
+          <div class="app-identity">
+            <img src="assets/jitou-icon-256.png" alt="极投应用图标" class="app-icon" />
+            <div class="app-title-block">
+              <div class="app-title-line">
+                <h3>极投 <span class="app-en">Jitou</span></h3>
+                <span class="meta-chip">Android</span>
+                <span class="meta-chip num">v2.0.1</span>
+                <span class="meta-chip">免费</span>
+              </div>
+              <p class="app-desc">
+                个人投资追踪应用。以 A 股 ETF 与个股为核心，兼顾港股、美股指数与加密资产，提供实时行情、K 线分析、市场温度计、风险体检、收益归因与 AI 深度分析。
+              </p>
             </div>
           </div>
-        </div>
+
+          <ul class="capability-list" aria-label="极投主要功能">
+            <li>实时行情</li>
+            <li>K 线分析</li>
+            <li>市场温度计</li>
+            <li>风险体检</li>
+            <li>收益归因</li>
+            <li>AI 分析</li>
+          </ul>
+
+          <div class="app-actions">
+            <a href="downloads/Jitou-Android-2.0.apk" class="lg-btn-primary btn-sm btn-download" data-app="极投">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M11 3h2v10.17l3.59-3.58L18 11l-6 6-6-6 1.41-1.41L11 13.17V3ZM5 19h14v2H5v-2Z" />
+              </svg>
+              <span>下载 APK</span>
+            </a>
+            <a href="https://invest.11s.space" target="_blank" rel="noopener noreferrer" class="lg-btn-ghost lg-surface btn-sm" data-lg-specular>打开 Web 版</a>
+          </div>
+        </article>
 
         <!-- DeskNote -->
-        <div class="app-card glass compact">
-          <div class="app-card-left">
-            <img src="assets/desknote-icon-256.png" alt="DeskNote 桌面便签" class="app-icon" />
-          </div>
-          <div class="app-card-body">
-            <div class="app-meta">
-              <h2>桌面便签 <span class="app-en">DeskNote</span></h2>
-              <span class="tag tag-green">Windows</span>
-              <span class="tag">v1.2.0</span>
-              <span class="tag tag-free">免费</span>
-            </div>
-            <p class="app-desc">
-              常驻桌面的便签与待办工具：双击即写、随手记录。内置三种可切换的现代化风格，
-              支持多字体、全局换肤、拖动缩放、待办清单与开机自启。轻量纯静，数据仅存本地。
-            </p>
-            <div class="app-features">
-              <span>✦ 随手记录</span>
-              <span>✦ 待办清单</span>
-              <span>✦ 拖动 & 缩放</span>
-              <span>✦ 三种风格</span>
-              <span>✦ 多字体</span>
-              <span>✦ 开机自启</span>
-            </div>
-            <div class="app-actions">
-              <a href="downloads/DeskNote-Setup-1.2.0.exe" class="btn btn-primary btn-sm btn-download" data-app="DeskNote">
-                <span class="btn-icon">↓</span> 下载安装包
-              </a>
+        <article class="app-row">
+          <div class="app-identity">
+            <img src="assets/desknote-icon-256.png" alt="DeskNote 应用图标" class="app-icon" />
+            <div class="app-title-block">
+              <div class="app-title-line">
+                <h3>桌面便签 <span class="app-en">DeskNote</span></h3>
+                <span class="meta-chip">Windows</span>
+                <span class="meta-chip num">v1.2.0</span>
+                <span class="meta-chip">免费</span>
+              </div>
+              <p class="app-desc">
+                常驻桌面的便签与待办工具，双击即写、随手记录。内置三种可切换风格，支持多字体、全局换肤、拖动缩放、待办清单与开机自启，全部数据仅存本地。
+              </p>
             </div>
           </div>
-        </div>
-      </div>
 
-      <!-- Coming soon -->
-      <div class="app-grid-row" style="margin-top:18px;">
-        <div class="app-card glass soon">
-          <div class="soon-icon">🚧</div>
-          <h3>更多应用开发中</h3>
-          <p>新的桌面与移动软件正在路上，敬请期待。</p>
-        </div>
+          <ul class="capability-list" aria-label="DeskNote 主要功能">
+            <li>随手记录</li>
+            <li>待办清单</li>
+            <li>拖动与缩放</li>
+            <li>三种风格</li>
+            <li>多字体切换</li>
+            <li>开机自启</li>
+          </ul>
+
+          <div class="app-actions">
+            <a href="downloads/DeskNote-Setup-1.2.0.exe" class="lg-btn-primary btn-sm btn-download" data-app="DeskNote">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M11 3h2v10.17l3.59-3.58L18 11l-6 6-6-6 1.41-1.41L11 13.17V3ZM5 19h14v2H5v-2Z" />
+              </svg>
+              <span>下载安装包</span>
+            </a>
+          </div>
+        </article>
       </div>
     </section>
 
     <!-- Downloads Table -->
-    <section class="downloads" id="downloads">
-      <h2 class="section-title">全部下载</h2>
-      <p class="section-sub">安装包与 SHA-256 校验值，确保文件完整安全。</p>
-      <div class="dl-table glass">
-        <div class="dl-row dl-head">
-          <span>应用</span>
-          <span>版本</span>
-          <span>平台</span>
-          <span>大小</span>
-          <span>操作</span>
+    <section class="section" id="downloads">
+      <header class="section-head">
+        <h2 class="section-title">全部下载</h2>
+        <p class="section-sub">直链安装包与 SHA-256 校验值，下载后可自行核对完整性。</p>
+      </header>
+
+      <div class="dl-table" role="table" aria-label="安装包下载清单">
+        <div class="dl-row dl-head" role="row">
+          <span role="columnheader">应用</span>
+          <span role="columnheader">版本</span>
+          <span role="columnheader">平台</span>
+          <span role="columnheader">大小</span>
+          <span role="columnheader">操作</span>
         </div>
-        <div class="dl-row">
-          <span class="dl-name">
+
+        <div class="dl-row" role="row">
+          <span class="dl-name" role="cell">
             <img src="assets/jitou-icon-64.png" alt="" class="dl-icon" />
-            极投 Jitou
+            <span>极投 Jitou</span>
           </span>
-          <span>2.0.1</span>
-          <span><span class="pill">Android 7.0+</span></span>
-          <span data-size="Jitou-Android-2.0.apk">—</span>
-          <span>
-            <a href="downloads/Jitou-Android-2.0.apk" class="btn btn-primary btn-sm btn-download" data-app="极投">下载</a>
+          <span class="num" role="cell">2.0.1</span>
+          <span role="cell"><span class="meta-chip">Android 7.0+</span></span>
+          <span class="num" role="cell" data-size="Jitou-Android-2.0.apk">-</span>
+          <span role="cell">
+            <a href="downloads/Jitou-Android-2.0.apk" class="lg-btn-primary btn-xs btn-download" data-app="极投">下载</a>
           </span>
         </div>
-        <div class="dl-row">
-          <span class="dl-name">
+
+        <div class="dl-row" role="row">
+          <span class="dl-name" role="cell">
             <img src="assets/desknote-icon-64.png" alt="" class="dl-icon" />
-            桌面便签 DeskNote
+            <span>桌面便签 DeskNote</span>
           </span>
-          <span>1.2.0</span>
-          <span><span class="pill">Windows 10+</span></span>
-          <span data-size="DeskNote-Setup-1.2.0.exe">—</span>
-          <span>
-            <a href="downloads/DeskNote-Setup-1.2.0.exe" class="btn btn-primary btn-sm btn-download" data-app="DeskNote">下载</a>
+          <span class="num" role="cell">1.2.0</span>
+          <span role="cell"><span class="meta-chip">Windows 10+</span></span>
+          <span class="num" role="cell" data-size="DeskNote-Setup-1.2.0.exe">-</span>
+          <span role="cell">
+            <a href="downloads/DeskNote-Setup-1.2.0.exe" class="lg-btn-primary btn-xs btn-download" data-app="DeskNote">下载</a>
           </span>
-        </div>
-        <div class="dl-row dl-empty">
-          <span class="dl-more">更多应用正在开发中，敬请期待 ✨</span>
         </div>
       </div>
 
-      <details class="checksum glass">
-        <summary>安装包 SHA-256 校验值</summary>
-        <p class="checksum-item">
-          <span>DeskNote-Setup-1.2.0.exe</span>
-          <code>4eb5f4b382c66229b7b5d9eda5a7efd0774a3e21556f6756c08121951a25a46b</code>
-        </p>
-        <p class="checksum-item">
-          <span>Jitou-Android-2.0.apk</span>
-          <code>05586F5A376224BC7D90AB0DA8C4DAAF3989D2F6F886218A0864112FA7CFD1AF</code>
-        </p>
+      <details class="checksum lg-surface" data-lg-specular>
+        <summary>
+          <span>安装包 SHA-256 校验值</span>
+          <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41Z" />
+          </svg>
+        </summary>
+        <div class="checksum-body">
+          <div class="checksum-item">
+            <span class="checksum-label">DeskNote-Setup-1.2.0.exe</span>
+            <code>4eb5f4b382c66229b7b5d9eda5a7efd0774a3e21556f6756c08121951a25a46b</code>
+          </div>
+          <div class="checksum-item">
+            <span class="checksum-label">Jitou-Android-2.0.apk</span>
+            <code>05586F5A376224BC7D90AB0DA8C4DAAF3989D2F6F886218A0864112FA7CFD1AF</code>
+          </div>
+        </div>
       </details>
     </section>
 
-    <!-- About -->
-    <section class="about" id="about">
-      <h2 class="section-title">关于本站</h2>
-      <div class="about-grid">
-        <div class="about-card glass">
-          <h3>📦 分发方式</h3>
-          <p>源代码托管于 GitHub，页面与安装包通过 Vercel 全球 CDN 分发，下载快速稳定。</p>
+    <!-- About (structured definition list, no 3-column icon-card trope) -->
+    <section class="section" id="about">
+      <header class="section-head">
+        <h2 class="section-title">关于本站</h2>
+      </header>
+
+      <dl class="about-list">
+        <div class="about-row">
+          <dt>分发方式</dt>
+          <dd>源代码托管于 GitHub，页面与安装包通过 Vercel 全球网络分发，直接下载无需中转。</dd>
         </div>
-        <div class="about-card glass">
-          <h3>🛡️ 安全提示</h3>
-          <p>Windows SmartScreen 提示时，点击「更多信息 → 仍要运行」即可；安装包数字签名正在申请中。</p>
+        <div class="about-row">
+          <dt>安全提示</dt>
+          <dd>Windows SmartScreen 出现未知发布者提示时，选择「更多信息」后再点击「仍要运行」即可；可结合上方 SHA-256 校验值核对文件。</dd>
         </div>
-        <div class="about-card glass">
-          <h3>💬 意见反馈</h3>
-          <p>欢迎在 GitHub 提交 Issue 或建议，你的每一条反馈都会让软件更好。</p>
+        <div class="about-row">
+          <dt>意见反馈</dt>
+          <dd>欢迎在对应 GitHub 仓库提交 Issue 或建议，所有后续版本都会第一时间同步到此页。</dd>
         </div>
-      </div>
+      </dl>
     </section>
   </main>
 
   <footer class="footer">
     <div class="footer-inner">
-      <span>© 2026 11s.space · 保留所有权利</span>
-      <span class="footer-links">
+      <span>&copy; 2026 11s.space</span>
+      <nav class="footer-links" aria-label="页脚导航">
         <a href="#top">返回顶部</a>
-        <span class="sep">·</span>
-        <a href="https://vercel.com" target="_blank" rel="noopener">Powered by Vercel</a>
-        <span class="sep">·</span>
-        <a href="https://github.com/TomShi11" target="_blank" rel="noopener">GitHub</a>
-      </span>
+        <a href="https://invest.11s.space" target="_blank" rel="noopener noreferrer">极投 Web</a>
+        <a href="https://huohua.11s.space" target="_blank" rel="noopener noreferrer">续火花助手</a>
+        <a href="https://github.com/TomShi11" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
     </div>
   </footer>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="toast lg-surface" id="toast" role="status" aria-live="polite"></div>
   <script src="js/main.js"></script>
 </body>
 </html>
